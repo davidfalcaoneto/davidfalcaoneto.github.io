@@ -28,6 +28,12 @@ p{margin:0 0 10px}
 .lede{font-size:18px;max-width:58ch;color:var(--ink)}
 .who{font-weight:700;font-size:17px;margin-bottom:18px}
 .who span{font-weight:400;color:var(--mute)}
+.who{margin-bottom:10px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.links a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);border-radius:3px;padding:6px 12px;min-height:36px;display:inline-flex;align-items:center}
+.links a:first-child{background:var(--em);border-color:var(--em);color:var(--emi)}
+.links a:hover{background:var(--pk);border-color:var(--pk);color:var(--pki)}
+.links a:focus-visible{outline:2px solid var(--em);outline-offset:2px}
 .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--ink)}
 .figs div{padding:16px 14px;border-left:2px solid var(--ink)}
@@ -91,6 +97,12 @@ p{margin:0 0 10px}
     <div class="top">
       <div>
         <div class="who">David Falcão <span>· consultor de BI e dados</span></div>
+        <nav class="links" aria-label="Contatos">
+          <a href="https://github.com/davidfalcaoneto?tab=repositories">Projetos no GitHub</a>
+          <a href="https://www.linkedin.com/in/davidfalcaoneto/">LinkedIn</a>
+          <a href="https://www.instagram.com/davidfalcaoneto/">Instagram</a>
+          <a href="https://buymeacoffee.com/davidfalcaoneto">Buy Me a Coffee</a>
+        </nav>
         <h1>Dez anos transformando dados em gestão, da farmácia à usina eólica</h1>
         <p class="lede">Painéis, modelos de dados, engenharia de dados e, desde 2026, agentes de IA para empresas de nove mercados, como consultor independente e como colaborador interno em uma grande rede de varejo farmacêutico.</p>
       </div>
