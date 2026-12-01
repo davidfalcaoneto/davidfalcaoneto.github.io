@@ -4,136 +4,151 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Portfólio de projetos de BI, dados e IA de 2016 a 2026, organizado por mercado.">
+<meta property="og:title" content="David Falcão · BI, dados e IA">
+<meta property="og:image" content="https://davidfalcaoneto.github.io/img/guitarra.jpg">
 <title>Portfólio David Falcão</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a consultant's record shown to prospective clients and employers
-   IDEA a medicine-box label: flat rectangles, one emerald block, clinical order — health is the lead market
-   PICTURE a 2016–2026 swimlane: every engagement as a bar in its market's row, health in emerald
-   COLOUR white ground, black ink, emerald #00a86b leading, pale pink #ffd6e0 support; night #04140d
-   TYPE Schibsted Grotesk 800 display + Schibsted Grotesk text
-   LAYOUT title left with key figures right, timeline full width beneath; phone stacks title, figures, timeline */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0b0b,#eef5f1);--mute:light-dark(#5a5f5c,#9fb3a8);--rule:light-dark(#e3e6e4,#1d3328);--em:light-dark(#00a86b,#19c785);--emi:light-dark(#ffffff,#04140d);--pk:light-dark(#ffd6e0,#4a2731);--pki:light-dark(#3d1220,#ffe3ea);--bar:light-dark(#1b1b1b,#cfdcd5);--bari:light-dark(#ffffff,#04140d);--soft:light-dark(#f3f5f4,#0b2219)}
+/* VOICE personal site of a working consultant: warm, editorial, first person
+   IDEA a personal notes site: a big portrait hero, one featured story, then a grid of short reads
+   PICTURE the stage photo bleeding out of a dark hero; below it the 2016–2026 timeline of engagements
+   COLOUR white paper, ink #141414, stage black #120b10, guitar gold #d9a441, data green #0a8f5a
+   TYPE Newsreader 600 display + Inter text
+   LAYOUT laptop: hero text left, photo right full-bleed; phone: photo on top, text under it */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0d0e);--ink:light-dark(#141414,#f1ece6);--mute:light-dark(#5e5b57,#a8a19a);--rule:light-dark(#e6e2dc,#2a2627);--soft:light-dark(#f6f3ef,#191617);--stage:#120b10;--gold:#d9a441;--goldi:#1d1406;--em:light-dark(#0a8f5a,#2fc287);--emi:light-dark(#ffffff,#0f0d0e);--bar:light-dark(#2b2b2b,#cfc8c1);--bari:light-dark(#ffffff,#0f0d0e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;margin:0}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 14px}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;font-weight:800;margin:0 0 8px}
-h3{font-size:19px;line-height:1.2;font-weight:700;margin:0 0 6px}
-p{margin:0 0 10px}
-.lede{font-size:18px;max-width:58ch;color:var(--ink)}
-.who{font-weight:700;font-size:17px;margin-bottom:18px}
-.who span{display:block;font-weight:400;font-size:15px;color:var(--mute);max-width:60ch;margin-top:2px}
-.who{margin-bottom:10px}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.links a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);border-radius:3px;padding:6px 12px;min-height:36px;display:inline-flex;align-items:center}
-.links a:first-child{background:var(--em);border-color:var(--em);color:var(--emi)}
-.links a:hover{background:var(--pk);border-color:var(--pk);color:var(--pki)}
-.links a:focus-visible{outline:2px solid var(--em);outline-offset:2px}
-.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--ink)}
-.figs div{padding:16px 14px;border-left:2px solid var(--ink)}
-.figs div:first-child{border-left:0;background:var(--em);color:var(--emi)}
-.figs b{display:block;font-size:clamp(32px,4vw,46px);line-height:1;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
-.figs small{display:block;font-size:14px;line-height:1.3;margin-top:6px}
-.tl{margin-top:clamp(24px,3vw,40px);border-top:2px solid var(--ink)}
-.tlh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:12px 0 6px}
-.tlh h2{font-size:20px;margin:0}
-.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
-.key i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:middle;border-radius:2px}
-.row{display:grid;grid-template-columns:200px minmax(0,1fr);border-top:1px solid var(--rule)}
-.row .lab{padding:10px 12px 10px 0;font-weight:700;font-size:15px;line-height:1.25}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.serif,h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;letter-spacing:-.015em}
+h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;margin:0 0 18px}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;margin:0 0 12px}
+h3{font-size:23px;line-height:1.2;margin:0 0 8px}
+p{margin:0 0 12px}
+.sub{font-size:18px;color:var(--mute);max-width:62ch}
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--stage);color:#f3ece4;padding:14px max(5vw,16px,env(safe-area-inset-right,0px)) 14px max(5vw,16px,env(safe-area-inset-left,0px));margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 14px)}
+.me{display:flex;align-items:center;gap:12px;text-decoration:none}
+.me img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.me b{font-family:Newsreader,Georgia,serif;font-size:22px;font-weight:600}
+.nav{display:flex;gap:4px 20px;flex-wrap:wrap;font-size:15px}
+.nav a{text-decoration:none;opacity:.85;padding:6px 0}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+/* hero */
+.hero{position:relative;background:var(--stage);color:#f3ece4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88svh,760px);overflow:hidden}
+.hero .txt{padding:clamp(40px,6vw,88px) clamp(24px,4vw,56px) clamp(40px,6vw,72px) max(5vw,16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+.hero .ph{position:relative}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--stage) 0%,rgba(18,11,16,0) 30%)}
+.bio{font-size:17px;color:#d6cbc0;max-width:46ch;margin-bottom:22px}
+.lede{font-size:19px;line-height:1.55;max-width:52ch;color:#f3ece4}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 30px}
+.links a{font-size:15px;font-weight:600;text-decoration:none;border:1.5px solid rgba(243,236,228,.5);border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center}
+.links a:first-child{background:var(--gold);border-color:var(--gold);color:var(--goldi)}
+.links a:hover{border-color:var(--gold)}
+.links a:focus-visible,.nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px solid rgba(243,236,228,.25);padding-top:18px;max-width:520px}
+.figs b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(34px,4vw,48px);line-height:1;font-weight:600;color:var(--gold);white-space:nowrap}
+.figs small{display:block;font-size:14px;line-height:1.35;color:#d6cbc0;margin-top:6px}
+/* featured */
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--em);margin-bottom:10px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:var(--soft);border-radius:14px;padding:22px}
+.card h3{font-size:21px}
+.card p{font-size:15px;color:var(--mute);margin:0}
+.box{border:1px solid var(--rule);border-radius:14px;padding:24px}
+.box ul{margin:8px 0 0;padding-left:18px}
+.box li{margin-bottom:7px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font-size:13px;background:var(--soft);border-radius:999px;padding:3px 10px}
+/* timeline */
+.tl{margin-top:28px}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:10px}
+.key i{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:middle;border-radius:3px}
+.row{display:grid;grid-template-columns:210px minmax(0,1fr);border-top:1px solid var(--rule)}
+.row .lab{padding:10px 12px 10px 0;font-weight:600;font-size:15px;line-height:1.25}
 .row .lab small{display:block;font-weight:400;color:var(--mute);font-size:13px}
 .trk{position:relative;padding:8px 0;background-image:linear-gradient(to right,var(--rule) 1px,transparent 1px);background-size:calc(100%/11) 100%}
 .ln{position:relative;height:24px;margin:3px 0}
-.b{position:absolute;top:0;height:24px;border-radius:3px;background:var(--bar);color:var(--bari);font-size:13px;line-height:24px;padding:0 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.b{position:absolute;top:0;height:24px;border-radius:5px;background:var(--bar);color:var(--bari);font-size:13px;line-height:24px;padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .b.h{background:var(--em);color:var(--emi)}
-.b.c{background:var(--pk);color:var(--pki);box-shadow:inset 0 0 0 2px var(--em);font-weight:700}
-.axis{display:grid;grid-template-columns:200px minmax(0,1fr);border-top:2px solid var(--ink)}
+.b.c{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 2px var(--em);font-weight:700}
+.b.ia{background:var(--gold);color:var(--goldi);font-weight:700}
+.axis{display:grid;grid-template-columns:210px minmax(0,1fr);border-top:1.5px solid var(--ink)}
 .yrs{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
 .yrs span{padding:6px 0 0 4px}
-.note{font-size:13px;color:var(--mute);margin-top:10px}
-.pink{background:var(--pk);color:var(--pki)}
-.pink .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,56px);align-items:start}
-.pink p{max-width:60ch}
-.feat{border:2px solid currentColor;padding:18px;background:var(--bg);color:var(--ink)}
-.feat ul{margin:8px 0 0;padding-left:18px}
-.feat li{margin-bottom:6px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tags span{font-size:13px;border:1px solid var(--ink);border-radius:3px;padding:2px 8px}
-.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0;border-top:2px solid var(--ink);border-left:2px solid var(--ink)}
-.m{border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:20px}
-.m.hl{background:var(--em);color:var(--emi)}
-.m.hl .ctx{color:var(--emi);opacity:.85}
-.ctx{font-size:14px;color:var(--mute);margin-bottom:10px}
-.m ul{margin:0;padding-left:18px}
-.m li{margin-bottom:5px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);border-top:2px solid var(--ink);padding-top:18px}
-.cols ul{margin:0;padding-left:18px}
-.cols li{margin-bottom:5px}
-.foot{border-top:2px solid var(--ink);font-size:14px;color:var(--mute)}
-.ai{background:var(--ink);color:var(--bg)}
-.aih{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,4vw,56px);align-items:end;margin-bottom:20px}
-.aih p{max-width:60ch;margin:0}
-.aig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--em)}
-.aig div{padding:18px 18px 4px 0;border-right:1px solid color-mix(in srgb,var(--bg) 25%,transparent);padding-left:18px}
-.aig div:first-child{padding-left:0}
-.aig div:last-child{border-right:0}
-.aig h3{color:var(--em)}
-.b.ia{background:var(--em);color:var(--emi);box-shadow:inset 0 0 0 2px var(--pk);font-weight:700}
-@media(max-width:900px){.aih,.aig{grid-template-columns:minmax(0,1fr)}.aig div{padding-left:0;border-right:0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}}
-@media(max-width:900px){.top,.pink .wrap{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.row,.axis{grid-template-columns:minmax(0,1fr)}.row .lab{padding:10px 0 0}.axis>div:first-child{display:none}.b{font-size:0;padding:0}.ln{height:14px}.b{height:14px}.yrs span:nth-child(even){visibility:hidden}.figs small{font-size:13px}}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+/* market grid */
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.m{background:var(--bg);border-radius:14px;padding:24px;border-top:5px solid var(--bar)}
+.m.hl{border-top-color:var(--em)}
+.m .ctx{font-size:14px;color:var(--mute);margin-bottom:12px}
+.m ul{margin:0;padding-left:18px;font-size:15px}
+.m li{margin-bottom:6px}
+/* how + about */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:24px}
+.cols ul{margin:0;padding-left:18px;font-size:15px}
+.cols li{margin-bottom:6px}
+.about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;border-top:1px solid var(--rule);padding-top:clamp(28px,4vw,48px)}
+.about img{width:clamp(120px,16vw,180px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.about p{font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.3;max-width:34ch;margin:0}
+.about small{display:block;font-size:15px;color:var(--mute);margin-top:10px;font-family:Inter,system-ui,sans-serif}
+footer{background:var(--stage);color:#d6cbc0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#f3ece4}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .ph{order:-1;height:min(70vw,440px)}.hero .ph::after{background:linear-gradient(0deg,var(--stage) 0%,rgba(18,11,16,0) 40%)}.hero .txt{padding-top:8px;padding-right:max(5vw,16px)}.feat,.cards3,.cols{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.row,.axis{grid-template-columns:minmax(0,1fr)}.row .lab{padding:10px 0 0}.axis>div:first-child{display:none}.b{font-size:0;padding:0;height:14px}.ln{height:14px}.yrs span:nth-child(even){visibility:hidden}.about{grid-template-columns:minmax(0,1fr)}.nav{display:none}}
 </style>
 </head>
 <body>
 
-<section class="band">
-  <div class="wrap">
-    <div class="top">
-      <div>
-        <div class="who">David Falcão <span>Casado, pai, músico, profissional de TI, ciclista e cristão. Não necessariamente nessa mesma ordem.</span></div>
-        <nav class="links" aria-label="Contatos">
-          <a href="https://github.com/davidfalcaoneto?tab=repositories">Projetos no GitHub</a>
-          <a href="https://www.linkedin.com/in/davidfalcaoneto/">LinkedIn</a>
-          <a href="https://www.instagram.com/davidfalcaoneto/">Instagram</a>
-          <a href="https://buymeacoffee.com/davidfalcaoneto">Buy Me a Coffee</a>
-        </nav>
-        <h1>Dez anos transformando dados em gestão, da farmácia à usina eólica</h1>
-        <p class="lede">Painéis, modelos de dados, engenharia de dados e, desde 2026, agentes de IA para empresas de nove mercados, como consultor independente e como colaborador interno em uma grande rede de varejo farmacêutico.</p>
-      </div>
-      <div class="figs">
-        <div><b>10</b><small>anos de projetos (2016–2026)</small></div>
-        <div><b>40+</b><small>organizações atendidas</small></div>
-        <div><b>9</b><small>mercados diferentes</small></div>
-      </div>
-    </div>
+<header class="bar">
+  <a class="me" href="#topo"><img src="img/avatar.jpg" alt="David Falcão"><b>David Falcão</b></a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#ia">IA</a><a href="#linha">Linha do tempo</a><a href="#mercados">Mercados</a><a href="#sobre">Sobre</a>
+  </nav>
+</header>
 
-    <div class="tl">
-      <div class="tlh">
-        <h2>Onde e quando cada projeto aconteceu</h2>
-        <div class="key"><span><i style="background:var(--em)"></i>Saúde e farma</span><span><i style="background:var(--bar)"></i>Demais mercados</span><span><i style="background:var(--pk);box-shadow:inset 0 0 0 2px var(--em)"></i>Colaborador interno</span><span><i style="background:var(--em);box-shadow:inset 0 0 0 2px var(--pk)"></i>IA generativa</span></div>
-      </div>
-      <div id="rows"></div>
-      <div class="axis"><div></div><div class="yrs" id="yrs"></div></div>
-      <p class="note">Cada barra é um cliente ou empregador, identificado só pelo perfil. Períodos aproximados, a partir das datas dos entregáveis.</p>
+<section class="hero" id="topo">
+  <div class="txt">
+    <p class="bio">Casado, pai, músico, profissional de TI, ciclista e cristão. Não necessariamente nessa mesma ordem.</p>
+    <h1>Dez anos transformando dados em gestão, da farmácia à usina eólica</h1>
+    <p class="lede">Painéis, modelos de dados, engenharia de dados e, desde 2026, agentes de IA para empresas de nove mercados, como consultor independente e como colaborador interno em uma grande rede de varejo farmacêutico.</p>
+    <nav class="links" aria-label="Contatos">
+      <a href="https://github.com/davidfalcaoneto?tab=repositories">Projetos no GitHub</a>
+      <a href="https://www.linkedin.com/in/davidfalcaoneto/">LinkedIn</a>
+      <a href="https://www.instagram.com/davidfalcaoneto/">Instagram</a>
+      <a href="https://buymeacoffee.com/davidfalcaoneto">Buy Me a Coffee</a>
+    </nav>
+    <div class="figs">
+      <div><b>10</b><small>anos de projetos, 2016 a 2026</small></div>
+      <div><b>40+</b><small>organizações atendidas</small></div>
+      <div><b>9</b><small>mercados diferentes</small></div>
     </div>
   </div>
+  <div class="ph"><img src="img/guitarra.jpg" alt="David tocando guitarra no palco"></div>
 </section>
 
-<section class="band pink">
-  <div class="wrap">
+<section class="band" id="ia">
+  <div class="wrap feat">
     <div>
-      <h2>Saúde e farma é o mercado mais profundo</h2>
-      <p>Atendi toda a cadeia: indústria e representação, distribuidoras de medicamentos e de produtos médico-hospitalares, redes de farmácias regionais, clínicas e uma rede nacional de farmácias, onde atuo internamente desde 2022.</p>
-      <p>Isso significa conhecer de perto sell-in e sell-out, positivação, rupturas, auditoria de mercado, indicadores setoriais de distribuição e programas de adesão ao tratamento.</p>
+      <span class="tag">Em destaque · 2026</span>
+      <h2>Desde 2026, IA virou parte da entrega</h2>
+      <p class="sub">Na rede nacional de farmácias onde atuo internamente, passei a construir soluções com IA generativa, integradas principalmente ao Claude. Por serem projetos internos, aparecem aqui só pelo tipo de solução.</p>
+      <div class="cards3">
+        <div class="card"><h3>Agentes conversacionais</h3><p>Assistentes que conversam com as áreas de negócio em linguagem natural, integrados aos fluxos e às fontes de informação da empresa.</p></div>
+        <div class="card"><h3>Construções rápidas</h3><p>Protótipos e ferramentas internas entregues em ciclos curtos, com a IA acelerando do desenho ao uso.</p></div>
+        <div class="card"><h3>Integrações com o Claude</h3><p>Modelos da Anthropic conectados a dados, documentação e processos, ao lado do BI já existente.</p></div>
+      </div>
     </div>
-    <div class="feat">
-      <h3>Rede nacional de varejo farmacêutico · colaborador interno · 2022–hoje</h3>
+    <div class="box">
+      <h3>Rede nacional de varejo farmacêutico · colaborador interno · 2022 até hoje</h3>
       <ul>
         <li>Painéis de adesão ao tratamento e fidelização: lembretes de uso e recompra, cupons, cadastro de medicamentos e clientes engajados, com segurança por linha (RLS).</li>
         <li>Jornada de agendamento de serviços de saúde em loja, navegação em aplicativo e product market fit de novos produtos.</li>
@@ -142,45 +157,50 @@ p{margin:0 0 10px}
         <li>Auditoria de qualidade de dados entre data warehouses na nuvem.</li>
         <li>Desde 2026: agentes conversacionais e construções rápidas com IA, integrados principalmente ao Claude.</li>
       </ul>
-      <div class="tags"><span>Power BI</span><span>Microsoft Fabric</span><span>BigQuery</span><span>Redshift</span><span>dbt</span><span>Python</span><span>Claude</span><span>Azure OpenAI</span></div>
+      <div class="chips"><span>Power BI</span><span>Microsoft Fabric</span><span>BigQuery</span><span>Redshift</span><span>dbt</span><span>Python</span><span>Claude</span><span>Azure OpenAI</span></div>
     </div>
   </div>
 </section>
 
-<section class="band ai">
+<section class="band" id="linha" style="padding-top:0">
   <div class="wrap">
-    <div class="aih">
-      <h2>Desde 2026, IA virou parte da entrega</h2>
-      <p>Na rede nacional de farmácias, passei a construir soluções com IA generativa, integradas principalmente ao Claude. Por serem projetos internos, aparecem aqui só pelo tipo de solução.</p>
-    </div>
-    <div class="aig">
-      <div><h3>Agentes conversacionais</h3><p>Assistentes que conversam com as áreas de negócio em linguagem natural, integrados aos fluxos e às fontes de informação da empresa.</p></div>
-      <div><h3>Construções rápidas</h3><p>Protótipos e ferramentas internas entregues em ciclos curtos, com a IA acelerando do desenho ao uso.</p></div>
-      <div><h3>Integrações com o Claude</h3><p>Modelos da Anthropic conectados a dados, documentação e processos, ao lado do ecossistema de BI já existente.</p></div>
+    <h2>Uma década, nove mercados</h2>
+    <p class="sub">Cada barra é um cliente ou empregador, identificado só pelo perfil. Saúde e farma é onde mais atuei: da indústria e representação à distribuição, às farmácias e às clínicas.</p>
+    <div class="tl">
+      <div class="key"><span><i style="background:var(--em)"></i>Saúde e farma</span><span><i style="background:var(--bar)"></i>Demais mercados</span><span><i style="box-shadow:inset 0 0 0 2px var(--em)"></i>Colaborador interno</span><span><i style="background:var(--gold)"></i>IA generativa</span></div>
+      <div id="rows"></div>
+      <div class="axis"><div></div><div class="yrs" id="yrs"></div></div>
+      <p class="note">Períodos aproximados, a partir das datas dos entregáveis.</p>
     </div>
   </div>
 </section>
 
-<section class="band">
+<section class="band soft" id="mercados">
   <div class="wrap">
     <h2>O que entreguei em cada mercado</h2>
-    <p class="ctx" style="margin-bottom:18px">Por confidencialidade, os clientes aparecem só pelo perfil.</p>
-    <div class="mk" id="mk"></div>
+    <p class="sub">Por confidencialidade, os clientes aparecem só pelo perfil.</p>
+    <div class="grid" id="mk"></div>
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="sobre">
   <div class="wrap">
     <h2>Como trabalho</h2>
     <div class="cols">
       <div><h3>Do problema ao painel</h3><ul><li>Entrevistas de levantamento com diretoria e áreas</li><li>Documento de escopo, matriz de indicadores e proposta de esforço</li><li>Protótipo de layout com a identidade visual do cliente</li><li>Validação, ajustes e documentação de uso e manutenção</li></ul></div>
-      <div><h3>Dados e modelagem</h3><ul><li>Power BI: DAX, modelagem dimensional, RLS, gateway, PBIP e TMDL</li><li>Microsoft Fabric, BigQuery, Redshift e dbt</li><li>SQL Server, Oracle, MySQL e PostgreSQL</li><li>Integração com ERPs, APIs de e-commerce e sistemas financeiros na nuvem</li><li>Agentes conversacionais e automações com Claude</li></ul></div>
+      <div><h3>Dados, modelagem e IA</h3><ul><li>Power BI: DAX, modelagem dimensional, RLS, gateway, PBIP e TMDL</li><li>Microsoft Fabric, BigQuery, Redshift e dbt</li><li>SQL Server, Oracle, MySQL e PostgreSQL</li><li>Integração com ERPs, APIs de e-commerce e sistemas financeiros na nuvem</li><li>Agentes conversacionais e automações com Claude</li></ul></div>
       <div><h3>Ensino e mentoria</h3><ul><li>Cursos de Power BI básico e avançado em escola de TI</li><li>Treinamentos in-company para equipes corporativas</li><li>Mentorias para times que já usam Power BI</li><li>Aulas abertas e conteúdo em vídeo sobre Power BI e DAX</li></ul></div>
+    </div>
+    <div class="about" style="margin-top:clamp(40px,6vw,72px)">
+      <img src="img/avatar.jpg" alt="Retrato de David Falcão">
+      <div><p>Casado, pai, músico, profissional de TI, ciclista e cristão. Não necessariamente nessa mesma ordem.</p><small>David Falcão · consultor de BI, dados e IA</small></div>
     </div>
   </div>
 </section>
 
-<footer class="band foot"><div class="wrap">Portfólio baseado em projetos reais de 2016 a 2026. Nomes de clientes e empregadores omitidos por confidencialidade.</div></footer>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap"><span>Portfólio baseado em projetos reais de 2016 a 2026. Nomes de clientes e empregadores omitidos por confidencialidade.</span><span><a href="https://github.com/davidfalcaoneto?tab=repositories">GitHub</a> · <a href="https://www.linkedin.com/in/davidfalcaoneto/">LinkedIn</a> · <a href="https://www.instagram.com/davidfalcaoneto/">Instagram</a></span></div>
+</footer>
 
 <script>
 {
@@ -225,24 +245,23 @@ const T=[
   ["Escola de TI: cursos de Power BI",2016,2019],["Telecom: in-company",2018,2020],
   ["Turmas, aulas abertas e vídeos",2019,2021]]}
 ];
-/* pack bars into lanes so none overlap */
 const lanes=es=>{const L=[];es.forEach(b=>{let l=L.find(x=>x.end<b[1]);if(!l){l={end:0,bs:[]};L.push(l)}l.bs.push(b);l.end=b[2]});return L};
 const pct=y=>((y-Y0)/N*100).toFixed(3);
 document.getElementById("rows").innerHTML=T.map(r=>`<div class="row"><div class="lab">${r.m}<small>${r.s}</small></div><div class="trk">${lanes(r.e).map(l=>`<div class="ln">${l.bs.map(b=>`<div class="b ${b[3]||(r.h?"h":"")}" style="left:${pct(b[1])}%;width:calc(${pct(b[2]+1)}% - ${pct(b[1])}% - 3px)" title="${b[0]} · ${b[1]===b[2]?b[1]:b[1]+"–"+b[2]}">${b[0]}</div>`).join("")}</div>`).join("")}</div></div>`).join("");
 document.getElementById("yrs").innerHTML=Array.from({length:N},(_,i)=>`<span>${Y0+i}</span>`).join("");
 
 const M=[
- {t:"Distribuição e atacado",c:"Distribuidoras atacadistas, com um cliente atendido continuamente desde 2016",l:["Comercial, análise por indústria parceira e aplicativo para o atacado","Pedidos do dia, lead time, rejeição e rentabilidade de pedidos","Compras x estoque, inadimplência e fluxo financeiro","DRE, plano de contas, fluxo de caixa e diagnóstico de ICMS","Venda consignada com metas por representante"]},
  {t:"Saúde e farma",h:1,c:"Indústria, representação, distribuição, farmácias e clínicas",l:["Sell-in e sell-out por distribuidor: mix, rupturas, dias e custo de estoque","Campanhas de positivação e metas por vendedor em dezenas de distribuidores","Cobertura de metas, DSO, acuracidade de vendas e rentabilidade","Indicadores setoriais de distribuição, faltas e dados de auditoria de mercado","Metas por loja e vendedor, crediário e projeção de fechamento do mês","BI comercial, logístico e financeiro para distribuidora médico-hospitalar"]},
+ {t:"Distribuição e atacado",c:"Distribuidoras atacadistas, uma delas atendida continuamente desde 2016",l:["Comercial, análise por indústria parceira e aplicativo para o atacado","Pedidos do dia, lead time, rejeição e rentabilidade de pedidos","Compras x estoque, inadimplência e fluxo financeiro","DRE, plano de contas, fluxo de caixa e diagnóstico de ICMS","Venda consignada com metas por representante"]},
  {t:"Varejo",c:"Supermercado com varejo e atacado, home center e marca de moda",l:["Boletins diários de varejo e atacado, margem por seção e comissão de vendedores","Curva ABC de materiais e lojas, relatório comercial e de resultados","BI por departamento em 18 áreas da moda: comercial, e-commerce, PCP, produção, qualidade, supply chain, RH e diretoria"]},
- {t:"Indústria",c:"Produção, compras e importação",l:["Planejamento de produção a partir do histórico de vendas, interno e terceirizado","Compras de mercadorias e serviços, estoque e produção semanal","Importadora têxtil: apuração de impostos, conferência de tributos de importação, custos comerciais e CMV"]},
  {t:"Energia renovável",c:"Operação e manutenção de parques eólicos, desde 2021",l:["Anomalias em aerogeradores e na infraestrutura de subestações e redes","Cronograma e gestão da manutenção, backlog e disponibilidade de ativos","Plano estratégico e inspeções de segurança"]},
+ {t:"Indústria",c:"Produção, compras e importação",l:["Planejamento de produção a partir do histórico de vendas, interno e terceirizado","Compras de mercadorias e serviços, estoque e produção semanal","Importadora têxtil: apuração de impostos, conferência de tributos de importação, custos comerciais e CMV"]},
  {t:"Construção",c:"Incorporadora com vários empreendimentos",l:["Orçamento aprovado x realizado por empreendimento e centro de custo","Painel financeiro e saldo de caixa integrados ao ERP"]},
  {t:"Setor público e entidades",c:"Judiciário, apoio a empresas, ensino e entidade de classe",l:["Administração de bancos de dados de sistemas judiciais, com acordo de nível de serviço","Gestão de prestação de contas de convênios, contratos e inadimplência, com mapas por município","Painéis do plano de desenvolvimento institucional de uma instituição de ensino","Alunos, cursos, eventos e financeiro da escola de uma entidade de classe"]},
- {t:"Serviços profissionais",c:"Contabilidade, BPO financeiro, advocacia e TI",l:["Posição e projeção de caixa e pagamentos da semana para mais de 12 empresas de um BPO financeiro (hotelaria, comunicação, climatização e outras)","Relatórios fiscais e de resultado para os clientes de um escritório contábil","Indicadores de liquidez, carga tributária e ciclo financeiro","Painel de gestão para escritório de advocacia","Chamados, CRM, segurança e projetos para empresas de TI"]},
+ {t:"Serviços profissionais",c:"Contabilidade, BPO financeiro, advocacia e TI",l:["Posição e projeção de caixa e pagamentos da semana para mais de 12 empresas de um BPO financeiro","Relatórios fiscais e de resultado para os clientes de um escritório contábil","Indicadores de liquidez, carga tributária e ciclo financeiro","Painel de gestão para escritório de advocacia","Chamados, CRM, segurança e projetos para empresas de TI"]},
  {t:"Educação corporativa",c:"Cursos, in-company e mentorias",l:["Cursos de Power BI básico e avançado com material próprio e exercícios","Treinamentos in-company de Power BI e DAX de 20 horas","Cursos de BI self-service e mentorias para equipes","Aulas abertas e série de vídeos sobre Power BI e DAX"]}
 ];
-document.getElementById("mk").innerHTML=M.map(x=>`<div class="m${x.h?" hl":""}"><h3>${x.t}</h3><div class="ctx">${x.c}</div><ul>${x.l.map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("");
+document.getElementById("mk").innerHTML=M.map(x=>`<article class="m${x.h?" hl":""}"><h3>${x.t}</h3><div class="ctx">${x.c}</div><ul>${x.l.map(i=>`<li>${i}</li>`).join("")}</ul></article>`).join("");
 }
 </script>
 </body>
