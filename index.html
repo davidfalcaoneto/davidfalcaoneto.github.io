@@ -9,7 +9,7 @@
 <title>Portfólio David Falcão</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE personal site of a working consultant: warm, editorial, first person
    IDEA a personal notes site: a big portrait hero, one featured story, then a grid of short reads
@@ -107,6 +107,7 @@ p{margin:0 0 12px}
 .gallery img{display:block;width:100%;height:clamp(200px,26vw,340px);object-fit:cover;border-radius:14px}
 .cv{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--rule);padding-top:clamp(28px,4vw,48px)}
 .cv p{max-width:62ch}
+.resumo{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.5;text-align:justify;hyphens:auto}
 .path{list-style:none;margin:8px 0 0;padding:0;border-left:2px solid var(--gold)}
 .path li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;padding:7px 0 7px 16px;font-size:15px;line-height:1.4}
 .path b{font-variant-numeric:tabular-nums;white-space:nowrap;min-width:6.5em}
@@ -207,9 +208,7 @@ footer a{color:#f3ece4}
     <div class="cv">
       <div>
         <h2>Sobre mim</h2>
-        <p>Sou profissional de dados, com mais de 18 anos em TI e mais de 8 dedicados a análise de dados e BI. Tenho formação em Estatística e em Gestão de TI, e trabalho com análise exploratória, SQL avançado, Python e construção de KPIs para decisões estratégicas e operacionais.</p>
-        <p>Hoje, em uma grande rede nacional de farmácias, trabalho com grandes volumes de dados de vendas, margem, ruptura, estoque e abastecimento. Conduzo a validação e a conciliação dos dados na migração entre plataformas de dados na nuvem, investigando divergências para garantir indicadores confiáveis.</p>
-        <p>Gosto de atuar como ponte entre as áreas de negócio e os times técnicos: traduzir uma demanda em indicador e regra de cálculo, e propor melhorias na forma como os dados são disponibilizados.</p>
+        <p class="resumo">Profissional de dados com mais de 18 anos em TI e mais de 8 em análise de dados e BI, formado em Estatística e Gestão de TI. Hoje, em uma grande rede nacional de farmácias, transformo grandes volumes de dados de vendas, estoque e abastecimento em indicadores confiáveis, e faço a ponte entre as áreas de negócio e os times técnicos.</p>
         <h3 style="margin-top:26px">Competências</h3>
         <div class="chips"><span>SQL avançado: SQL Server, PostgreSQL, Oracle, Redshift, BigQuery</span><span>Python: pandas e PySpark</span><span>R</span><span>Estatística e análise exploratória</span><span>Azure Data Factory</span><span>Databricks</span><span>Microsoft Fabric</span><span>Apache Airflow</span><span>Power BI e DAX avançado</span><span>Git, PBIP e deployment pipelines</span><span>Qualidade e governança de dados</span><span>Levantamento de requisitos</span></div>
       </div>
