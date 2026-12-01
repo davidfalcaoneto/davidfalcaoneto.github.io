@@ -101,6 +101,9 @@ p{margin:0 0 12px}
 .about img{width:clamp(120px,16vw,180px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
 .about p{font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.3;max-width:34ch;margin:0}
 .about small{display:block;font-size:15px;color:var(--mute);margin-top:10px;font-family:Inter,system-ui,sans-serif}
+.gallery{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px;margin-top:clamp(24px,3vw,36px)}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;height:clamp(200px,26vw,340px);object-fit:cover;border-radius:14px}
 .cv{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--rule);padding-top:clamp(28px,4vw,48px)}
 .cv p{max-width:62ch}
 .path{list-style:none;margin:8px 0 0;padding:0;border-left:2px solid var(--gold)}
@@ -112,13 +115,13 @@ footer{background:var(--stage);color:#d6cbc0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:#f3ece4}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .ph{order:-1;height:min(70vw,440px)}.hero .ph::after{background:linear-gradient(0deg,var(--stage) 0%,rgba(18,11,16,0) 40%)}.hero .txt{padding-top:8px;padding-right:max(5vw,16px)}.feat,.cards3,.cols,.cv{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.row,.axis{grid-template-columns:minmax(0,1fr)}.row .lab{padding:10px 0 0}.axis>div:first-child{display:none}.b{font-size:0;padding:0;height:14px}.ln{height:14px}.yrs span:nth-child(even){visibility:hidden}.about{grid-template-columns:minmax(0,1fr)}.nav{display:none}.path li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.row,.axis{grid-template-columns:minmax(0,1fr)}.row .lab{padding:10px 0 0}.axis>div:first-child{display:none}.b{font-size:0;padding:0;height:14px}.ln{height:14px}.yrs span:nth-child(even){visibility:hidden}.about{grid-template-columns:minmax(0,1fr)}.nav{display:none}.path li{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 
 <header class="bar">
-  <a class="me" href="#topo"><img src="img/avatar.jpg" alt="David Falcão"><b>David Falcão</b></a>
+  <a class="me" href="#topo"><img src="img/retrato.jpg" alt="David Falcão"><b>David Falcão</b></a>
   <nav class="nav" aria-label="Seções">
     <a href="#ia">IA</a><a href="#linha">Linha do tempo</a><a href="#mercados">Mercados</a><a href="#sobre">Sobre</a>
   </nav>
@@ -201,8 +204,12 @@ footer a{color:#f3ece4}
       <div><h3>Ensino e mentoria</h3><ul><li>Cursos de Power BI básico e avançado em escola de TI</li><li>Treinamentos in-company para equipes corporativas</li><li>Mentorias para times que já usam Power BI</li><li>Aulas abertas e conteúdo em vídeo sobre Power BI e DAX</li></ul></div>
     </div>
     <div class="about" style="margin-top:clamp(40px,6vw,72px)">
-      <img src="img/avatar.jpg" alt="Retrato de David Falcão">
+      <img src="img/retrato.jpg" alt="Retrato de David Falcão">
       <div><p>Casado, pai, músico, profissional de TI, ciclista e cristão. Não necessariamente nessa mesma ordem.</p><small>David Falcão · analista de dados sênior</small></div>
+    </div>
+    <div class="gallery">
+      <figure><img src="img/pedal.jpg" alt="Pedal wah verde pintado com caveira e flores" loading="lazy"></figure>
+      <figure><img src="img/amplificador.jpg" alt="Microfones posicionados na frente de um amplificador de guitarra" loading="lazy"></figure>
     </div>
     <div class="cv">
       <div>
