@@ -2,7 +2,7 @@
 
 Consultor de BI e dados. Projetos de 2016 a 2026 em nove mercados: saúde e farma, distribuição e atacado, varejo, indústria, energia renovável, construção, setor público, serviços profissionais e educação corporativa.
 
-Desde 2026: agentes conversacionais e construções rápidas com IA, integrados principalmente ao Claude.
+Desde 2026: agentes conversacionais e construções rápidas com IA generativa.
 
 **Veja o portfólio:** https://davidfalcaoneto.github.io
 
